@@ -1,0 +1,170 @@
+﻿arquivo;coluna;descricao;tipo_dado
+calendario_operacional.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+calendario_operacional.csv;dia_semana;Dia semana — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;inicio_janela;Inicio janela — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;fim_janela;Fim janela — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;janela_bruta_min;Minutos diários entre 05h30 e 21h00;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;tolerancia_pessoal_planejamento_pct;Tolerancia pessoal planejamento pct — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;tolerancia_teorica_min;Tolerancia teorica min — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;intervalo_t1_inicio;Intervalo t1 inicio — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;intervalo_t1_fim;Intervalo t1 fim — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;intervalo_t2_inicio;Intervalo t2 inicio — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;intervalo_t2_fim;Intervalo t2 fim — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;troca_responsavel_final;Troca responsavel final — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;feriado_nao_excluido;Feriado nao excluido — valor simulado;Simulado ou calculado a partir de simulação
+calendario_operacional.csv;cenario;Cenario — valor simulado;Simulado ou calculado a partir de simulação
+intervencoes.csv;intervencao_id;Intervencao id — valor simulado;Simulado ou calculado a partir de simulação
+intervencoes.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+intervencoes.csv;operador_id;Identificador fictício do operador;Simulado ou calculado a partir de simulação
+intervencoes.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+intervencoes.csv;tipo;Tipo — valor simulado;Simulado ou calculado a partir de simulação
+intervencoes.csv;descricao;Descricao — valor simulado;Simulado ou calculado a partir de simulação
+intervencoes.csv;resultado;Resultado — valor simulado;Simulado ou calculado a partir de simulação
+intervencoes.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+operadores.csv;operador_id;Identificador fictício do operador;Simulado ou calculado a partir de simulação
+operadores.csv;operador;Nome fictício do operador;Simulado ou calculado a partir de simulação
+operadores.csv;turno_base;Turno normalmente associado ao operador;Simulado ou calculado a partir de simulação
+operadores.csv;serradora_base;Máquina normalmente associada ao operador;Simulado ou calculado a partir de simulação
+operadores.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+paradas.csv;parada_id;Identificador único da parada;Simulado ou calculado a partir de simulação
+paradas.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+paradas.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+paradas.csv;inicio;Data/hora de início;Simulado ou calculado a partir de simulação
+paradas.csv;fim;Data/hora de término;Simulado ou calculado a partir de simulação
+paradas.csv;duracao_s;Tempo da parada, segundos;Simulado ou calculado a partir de simulação
+paradas.csv;causa_codigo;Código do motivo da parada;Simulado ou calculado a partir de simulação
+paradas.csv;motivo;Categoria textual da parada;Simulado ou calculado a partir de simulação
+paradas.csv;classificacao;Regra de classificação no OEE: programada ou não programada;Simulado ou calculado a partir de simulação
+paradas.csv;ordem_em_execucao;Ordem no início da parada quando identificada;Simulado ou calculado a partir de simulação
+paradas.csv;turno_inicio;Turno que iniciou a parada;Simulado ou calculado a partir de simulação
+paradas.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+parametros_corte.csv;parametro_id;Identificador da receita de corte de referência;Simulado ou calculado a partir de simulação
+parametros_corte.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+parametros_corte.csv;material;Qualidade do aço;Simulado ou calculado a partir de simulação
+parametros_corte.csv;perfil;Geometria da seção;Simulado ou calculado a partir de simulação
+parametros_corte.csv;dimensao_externa_mm;Diâmetro externo ou lado em milímetros;Simulado ou calculado a partir de simulação
+parametros_corte.csv;espessura_parede_mm;Espessura da parede para tubos;Simulado ou calculado a partir de simulação
+parametros_corte.csv;area_secao_cm2;Área transversal por barra em cm²;Simulado ou calculado a partir de simulação
+parametros_corte.csv;pecas_simultaneas_padrao;Peças simultâneas previstas na receita de corte;Simulado ou calculado a partir de simulação
+parametros_corte.csv;ic_min_cm2_min;Índice mínimo de corte do catálogo (cm²/min);Simulado ou calculado a partir de simulação
+parametros_corte.csv;ic_max_cm2_min;Índice máximo de corte do catálogo (cm²/min);Simulado ou calculado a partir de simulação
+parametros_corte.csv;vc_catalogo_m_min;Velocidade de corte indicada na faixa do catálogo;Simulado ou calculado a partir de simulação
+parametros_corte.csv;denticao_catalogo;Dentição informada no catálogo;Simulado ou calculado a partir de simulação
+parametros_corte.csv;ref_linha_catalogo;Linha da referência no arquivo fonte;Simulado ou calculado a partir de simulação
+parametros_corte.csv;fator_maquina_simulado;Multiplicador didático do tempo de corte em relação ao catálogo;Simulado ou calculado a partir de simulação
+parametros_corte.csv;tempo_corte_padrao_s;Tempo calculado para referência acadêmica;Simulado ou calculado a partir de simulação
+parametros_corte.csv;tolerancia_s;Tolerância didática fixa, em segundos;Simulado ou calculado a partir de simulação
+parametros_corte.csv;limite_inferior_s;Tempo mínimo da faixa didática;Simulado ou calculado a partir de simulação
+parametros_corte.csv;limite_superior_s;Tempo máximo da faixa didática;Simulado ou calculado a partir de simulação
+parametros_corte.csv;origem_parametro;Origem parametro — valor simulado;Simulado ou calculado a partir de simulação
+parametros_corte.csv;validacao_operacional;Aviso de que os parâmetros não foram validados para uso na produção;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;ciclo_id;Identificador único do ciclo;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+producao_ciclos.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;turno;Turno responsável pelo início do ciclo;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;operador_id;Identificador fictício do operador;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;ordem_producao;Identificador único da ordem de produção;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;parametro_id;Identificador da receita de corte de referência;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;material;Qualidade do aço;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;perfil;Geometria da seção;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;dimensao_mm;Dimensão principal da seção em milímetros;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;espessura_mm;Espessura da parede para tubos;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;comprimento_peca_mm;Comprimento programado da peça em milímetros (até 1.000);Simulado ou calculado a partir de simulação
+producao_ciclos.csv;pecas_no_ciclo;Número de barras/peças processadas no mesmo ciclo;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;pecas_boas;Peças conformes;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;pecas_refugadas;Peças não conformes;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;inicio;Data/hora de início;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;fim;Data/hora de término;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_corte_padrao_s;Tempo calculado para referência acadêmica;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;limite_inferior_s;Tempo mínimo da faixa didática;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;limite_superior_s;Tempo máximo da faixa didática;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_corte_real_s;Tempo de corte simulado no ciclo;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;desvio_tempo_corte_s;Tempo real menos tempo padrão (segundos);Simulado ou calculado a partir de simulação
+producao_ciclos.csv;desvio_tempo_corte_pct;Desvio em percentual do padrão;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;status_tempo_corte;Dentro, Abaixo ou Acima da faixa estabelecida;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;possivel_causa_desvio;"Hipótese simulada para desvio; não é causalidade comprovada";Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_puxada_s;Tempo da alimentação longitudinal, por serradora e comprimento;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_refile_s;Tempo do corte extra devido a ponta anômala;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;refile;Indica refile na extremidade do material;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;comprimento_refile_mm;Comprimento descartado por refile, mm;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_subida_s;Tempo para retorno do cabeçote;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_prensa_s;Tempo de fixação/liberação;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_retirada_s;Tempo para retirada das peças;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;troca_barra;Indica início de nova barra;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_troca_barra_s;Tempo de abastecimento quando há nova barra;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_total_ciclo_s;Soma dos componentes do tempo do ciclo;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tempo_ideal_oee_s;Tempo idealizado para o desempenho do OEE — simulado;Simulado ou calculado a partir de simulação
+producao_ciclos.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+programacao.csv;ordem_producao;Identificador único da ordem de produção;Simulado ou calculado a partir de simulação
+programacao.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+programacao.csv;emissao;Data da criação da ordem;Simulado ou calculado a partir de simulação
+programacao.csv;data_programada;Data para a qual a ordem foi inicialmente planejada;Simulado ou calculado a partir de simulação
+programacao.csv;prazo;Data limite para concluir a ordem;Simulado ou calculado a partir de simulação
+programacao.csv;parametro_id;Identificador da receita de corte de referência;Simulado ou calculado a partir de simulação
+programacao.csv;material;Qualidade do aço;Simulado ou calculado a partir de simulação
+programacao.csv;perfil;Geometria da seção;Simulado ou calculado a partir de simulação
+programacao.csv;dimensao_mm;Dimensão principal da seção em milímetros;Simulado ou calculado a partir de simulação
+programacao.csv;comprimento_peca_mm;Comprimento programado da peça em milímetros (até 1.000);Simulado ou calculado a partir de simulação
+programacao.csv;comprimento_barra_mm;Comprimento inicial da barra, milímetros;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_programada;Peças boas solicitadas na ordem;Simulado ou calculado a partir de simulação
+programacao.csv;prioridade;Prioridade — valor simulado;Simulado ou calculado a partir de simulação
+programacao.csv;total_pecas_produzidas;Peças processadas incluindo rejeitadas;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_boa;Peças aprovadas produzidas na ordem;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_refugada;Peças rejeitadas;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_boa_ate_prazo;Peças boas produzidas até a data limite;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_pendente_ate_prazo;Saldo não atendido na data limite;Simulado ou calculado a partir de simulação
+programacao.csv;quantidade_pendente_final;Saldo não atendido ao final dos seis meses;Simulado ou calculado a partir de simulação
+programacao.csv;data_conclusao;Data em que a quantidade boa atingiu a meta da ordem;Simulado ou calculado a partir de simulação
+programacao.csv;atraso_dias_uteis;Dias úteis de atraso calculados após o prazo;Simulado ou calculado a partir de simulação
+programacao.csv;situacao_final;Estado da ordem no fechamento da base;Simulado ou calculado a partir de simulação
+programacao.csv;maior_parada_no_periodo;Motivo de parada com maior duração na serradora durante a ordem (não comprova causa);Simulado ou calculado a partir de simulação
+programacao.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+resumo_diario.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+resumo_diario.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+resumo_diario.csv;janela_bruta_min;Minutos diários entre 05h30 e 21h00;Simulado ou calculado a partir de simulação
+resumo_diario.csv;paradas_programadas_min;Tempo de parada programada e excluída do denominador OEE;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tempo_programado_oee_min;Janela menos paradas programadas;Simulado ou calculado a partir de simulação
+resumo_diario.csv;paradas_nao_programadas_min;Perdas de disponibilidade por paradas não programadas;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tempo_operando_min;Tempo somado dos ciclos em minutos;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tempo_ideal_total_min;Soma do tempo idealizado dos ciclos em minutos;Simulado ou calculado a partir de simulação
+resumo_diario.csv;ciclos;Número de ciclos;Simulado ou calculado a partir de simulação
+resumo_diario.csv;pecas_processadas;Total de peças processadas incluindo refugos;Simulado ou calculado a partir de simulação
+resumo_diario.csv;pecas_boas;Peças conformes;Simulado ou calculado a partir de simulação
+resumo_diario.csv;pecas_refugadas;Peças não conformes;Simulado ou calculado a partir de simulação
+resumo_diario.csv;disponibilidade_pct;Tempo operando dividido pelo tempo programado OEE (%);Simulado ou calculado a partir de simulação
+resumo_diario.csv;desempenho_pct;Tempo idealizado dividido pelo tempo operando (%);Simulado ou calculado a partir de simulação
+resumo_diario.csv;qualidade_pct;Peças boas divididas por processadas (%);Simulado ou calculado a partir de simulação
+resumo_diario.csv;oee_pct;Disponibilidade × desempenho × qualidade (%);Simulado ou calculado a partir de simulação
+resumo_diario.csv;conformidade_tempo_corte_pct;Percentual de cortes dentro da faixa ±30 s;Simulado ou calculado a partir de simulação
+resumo_diario.csv;cortes_abaixo;Quantidade de cortes abaixo do mínimo;Simulado ou calculado a partir de simulação
+resumo_diario.csv;cortes_acima;Quantidade de cortes acima do máximo;Simulado ou calculado a partir de simulação
+resumo_diario.csv;refiles;Quantidade de ciclos com refile;Simulado ou calculado a partir de simulação
+resumo_diario.csv;refugo_refile_mm;Somatório do comprimento descartado por refile;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tolerancia_planejamento_pct;Tolerância pessoal teórica do planejamento — não abatida do OEE;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tolerancia_nao_descontada_oee;Confirmação de que a tolerância não foi descontada no OEE;Simulado ou calculado a partir de simulação
+resumo_diario.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;data;Data do evento (AAAA-MM-DD);Simulado ou calculado a partir de simulação
+resumo_turnos.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;turno;Turno responsável pelo início do ciclo;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;janela_atribuida_min;Minutos únicos atribuídos ao turno, sem sobreposição;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;parada_programada_min;Tempo de parada programada e excluída do OEE no turno;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;parada_nao_programada_min;Perdas de disponibilidade do turno;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;operacao_min;Tempo operando atribuído ao turno;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;ciclos_concluidos;Ciclos finalizados durante o turno;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;pecas_processadas;Total de peças processadas incluindo refugos;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;pecas_boas;Peças conformes;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;pecas_refugadas;Peças não conformes;Simulado ou calculado a partir de simulação
+resumo_turnos.csv;disponibilidade_pct;Tempo operando dividido pelo tempo programado OEE (%);Simulado ou calculado a partir de simulação
+resumo_turnos.csv;desempenho_pct;Tempo idealizado dividido pelo tempo operando (%);Simulado ou calculado a partir de simulação
+resumo_turnos.csv;qualidade_pct;Peças boas divididas por processadas (%);Simulado ou calculado a partir de simulação
+resumo_turnos.csv;oee_pct;Disponibilidade × desempenho × qualidade (%);Simulado ou calculado a partir de simulação
+resumo_turnos.csv;tipo_dado;Identifica o dado como simulado;Simulado ou calculado a partir de simulação
+serradoras.csv;serradora;Identificador da máquina, SE01 a SE10;Simulado ou calculado a partir de simulação
+serradoras.csv;capacidade_dimensao_mm;Capacidade dimensao mm — valor simulado;Simulado ou calculado a partir de simulação
+serradoras.csv;velocidade_puxada_mm_s;Velocidade puxada mm s — valor simulado;Simulado ou calculado a partir de simulação
+serradoras.csv;tempo_subida_s;Tempo para retorno do cabeçote;Simulado ou calculado a partir de simulação
+serradoras.csv;tempo_prensa_s;Tempo de fixação/liberação;Simulado ou calculado a partir de simulação
+serradoras.csv;tempo_retirada_s;Tempo para retirada das peças;Simulado ou calculado a partir de simulação
+serradoras.csv;fator_teorico_simulado;Fator teorico simulado — valor simulado;Simulado ou calculado a partir de simulação
+serradoras.csv;situacao;Situacao — valor simulado;Simulado ou calculado a partir de simulação
+serradoras.csv;observacao;Observacao — valor simulado;Simulado ou calculado a partir de simulação

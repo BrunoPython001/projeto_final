@@ -1,0 +1,85 @@
+PROJETO FINAL SENAI — ANÁLISE DE DADOS DAS SERRADORAS
+===============================================
+BASE INTEGRALMENTE SIMULADA. NÃO É HISTÓRICO REAL DA EMPRESA.
+
+PERÍODO: 01/06/2026 a 30/11/2026, 131 dias de segunda a sexta.
+SERRADORAS: SE01–SE10. DOIS TURNOS com cobertura alternada no almoço.
+
+ARQUIVOS (CSV separados por ponto e vírgula, codificação UTF-8 com BOM):
+- serradoras.csv             : equipamentos e características SIMULADAS
+- operadores.csv             : 20 operadores fictícios (um por serradora e turno base)
+- parametros_corte.csv       : parâmetro teórico por máquina/material/seção; tolerância ±30 s
+- calendario_operacional.csv : dias de segunda a sexta e tolerância de pessoal (6%) para planejamento
+- programacao.csv            : ordens e metas, prazo, produção consolidada e atraso
+- producao_ciclos.csv        : início e fim de cada ciclo; tempo de corte padrão e realizado; puxada etc.
+- paradas.csv                : início e fim, todas as categorias P01–P12, além de PT01
+- resumo_diario.csv          : indicadores de OEE calculados pelos eventos por serradora/dia
+- resumo_turnos.csv          : indicadores por turno sem dupla contagem do tempo da serradora
+- intervencoes.csv           : ações corretivas/treinamentos FICTÍCIOS para análises antes/depois
+
+COMO IMPORTAR NO JUPYTER:
+import pandas as pd
+producao = pd.read_csv('producao_ciclos.csv', sep=';', encoding='utf-8-sig')
+paradas = pd.read_csv('paradas.csv', sep=';', encoding='utf-8-sig')
+resumo = pd.read_csv('resumo_diario.csv', sep=';', encoding='utf-8-sig')
+
+LÓGICA OPERACIONAL:
+- Janela da serradora: 05h30–21h00 (15h30). Não há operação simultânea duplicada.
+- Responsabilidade por turno, na máquina: T1 05h30–11h00 e 12h12–13h45;
+  T2 11h00–12h12 e 13h45–21h00. Das 13h15 às 14h15 as equipes se sobrepõem,
+  mas a máquina é operada por apenas um operador por instante (troca assumida 13h45).
+- P11 e PT01 são paradas programadas excluídas do tempo programado do OEE;
+  demais paradas são não programadas. PT01 só aparece quando houve pausa real.
+- 6% é tolerância teórica de necessidades pessoais para planejamento;
+  NÃO é descontada de novo do OEE. Ausências reais geram P10.
+- Sábado e domingo não aparecem. FERIADOS e férias NÃO são excluídos:
+  o período foi considerado produtivo de segunda a sexta, como combinado.
+- Tempo de puxada depende da máquina e do comprimento da peça, e NÃO do operador.
+- Refile é eventual e ocorre quando a extremidade da barra apresenta anomalia.
+  Se ocorrer, é a segunda etapa após a alimentação. Tempo de refile é separado.
+- O parâmetro monitorado pelo operador é o TEMPO DE CORTE, não o avanço da lâmina.
+- Os tempos de corte teóricos usam geometria da seção e o valor Ic mínimo da faixa
+  da planilha Calculadora_Corte_Andorinha.xlsx (aba Catalogo, revisão indicada 25/10/2026).
+  Fatores por máquina e tempos auxiliares foram criados artificialmente.
+  Não representam condições operacionais validadas nem recomendações de regulagem.
+- Tolerância provisória uniforme de ±30 segundos por corte. Em cortes curtos,
+  o mínimo é limitado a 1 segundo; não é uma regra técnica validada.
+- 'Dentro', 'Abaixo' e 'Acima' se referem exclusivamente ao tempo efetivo de corte.
+  Um tempo muito curto pode indicar risco, não prova falha de qualidade/lâmina.
+- Ordens que sobram são carregadas para os dias úteis seguintes. Para atribuir
+  principal parada de uma ordem, a coluna maior_parada_no_periodo representa
+  a parada mais longa somada na serradora durante seu período, NÃO causa provada.
+- As ações de intervenção e eventuais melhoras são simuladas e NÃO provam causalidade.
+
+OEE (no resumo diário):
+Tempo programado OEE = 930 min - paradas programadas.
+Tempo operando = soma dos tempos de todos os ciclos.
+Disponibilidade = tempo operando / tempo programado OEE.
+Desempenho = soma dos tempos IDEALIZADOS / tempo operando.
+Qualidade = peças boas / peças processadas.
+OEE = disponibilidade x desempenho x qualidade (frações).
+O 'tempo idealizado' é fator acadêmico de 97% da duração de referência do ciclo,
+ inclusive operações auxiliares, e não estudo de tempos validado.
+
+OBSERVAÇÕES PARA A ANÁLISE:
+- Operações simultâneas: algumas receitas cortam 2 ou 3 barras por ciclo;
+  a produtividade é peças produzidas / tempo efetivo, distinguindo de ciclos.
+- A análise estatística e o Machine Learning com esse conjunto medem padrões
+  dos dados simulados e NÃO comprovam previsão do comportamento real.
+- Para comparar OEE por semestre, mês ou serradora, agregue os tempos e as peças
+  antes de calcular os indicadores (não faça média simples dos percentuais).
+- Meta gerencial de OEE: 85%; SE05/SE08/SE03 têm situações adversas simuladas.
+- Os CSVs são tabelas-fato/cadastro conectadas por serradora, data,
+  ordem_producao, parametro_id e operador_id.
+
+REGISTROS GERADOS:
+  serradoras.csv: 10
+  operadores.csv: 20
+  parametros_corte.csv: 408
+  calendario_operacional.csv: 131
+  intervencoes.csv: 4
+  programacao.csv: 2.680
+  producao_ciclos.csv: 348.018
+  paradas.csv: 8.840
+  resumo_diario.csv: 1.310
+  resumo_turnos.csv: 2.620

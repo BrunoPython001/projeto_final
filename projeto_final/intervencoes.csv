@@ -1,0 +1,5 @@
+﻿intervencao_id;data;operador_id;serradora;tipo;descricao;resultado;tipo_dado
+INT001;2026-09-01;OPR04;SE02;Orientação / intervenção simulada;Orientação sobre tempo mínimo de corte;Avaliar antes/depois com os dados simulados;Simulado
+INT002;2026-08-18;OPR07;SE04;Orientação / intervenção simulada;Treinamento para seguir tempo padrão;Avaliar antes/depois com os dados simulados;Simulado
+INT003;2026-10-05;OPR13;SE07;Orientação / intervenção simulada;Revisão de procedimento de tempo de corte;Avaliar antes/depois com os dados simulados;Simulado
+INT004;2026-09-15;OPR17;SE09;Orientação / intervenção simulada;Orientação de padronização de corte;Avaliar antes/depois com os dados simulados;Simulado

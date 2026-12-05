@@ -1,0 +1,11 @@
+﻿serradora;capacidade_dimensao_mm;velocidade_puxada_mm_s;tempo_subida_s;tempo_prensa_s;tempo_retirada_s;fator_teorico_simulado;situacao;observacao
+SE01;200;65;10;9;9;1.06;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE02;220;70;12;10;10;0.99;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE03;250;75;9;9;9;1.08;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE04;250;60;11;11;11;0.95;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE05;280;85;8;8;9;1.01;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE06;200;68;10;9;9;1.1;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE07;260;78;12;10;10;0.97;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE08;240;72;9;10;10;1.05;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE09;220;67;11;9;9;1.0;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"
+SE10;300;80;8;8;8;0.93;Simulada;"Capacidade e fatores da maquina ficticios; nao aplicar em producao"

@@ -1,0 +1,22 @@
+PROJETO FINAL SENAI — ATUALIZAÇÃO DA BASE CSV (VERSÃO OEE 85%)
+
+PARA CONTINUAR NO MESMO NOTEBOOK NO VS CODE:
+1. Salve o notebook analise_serradoras.ipynb (Ctrl+S).
+2. Faça uma cópia de segurança da pasta atual do projeto.
+3. Extraia este ZIP.
+4. Copie TODOS os CSVs extraídos para a mesma pasta do notebook, substituindo os CSVs antigos.
+5. Mantenha o arquivo .ipynb existente (NÃO o substitua ou apague).
+6. No VS Code, abra o notebook e use Run All / Executar Tudo, iniciando da primeira célula.
+7. Os comandos pd.read_csv("resumo_diario.csv", sep=";") continuam funcionando.
+
+RESUMO DOS ALVOS DIDÁTICOS (médias SIMULADAS por máquina):
+SE05: disponibilidade ~64,82%, OEE ~61,19%, perdas por falhas mecânicas/elétricas e quebra de lâmina.
+SE08: disponibilidade ~77,20%, OEE ~72,35%, perdas por abastecimento/ponte rolante.
+SE03: disponibilidade ~83,29%, OEE ~78,75%, perdas por regulagem e troca de lâmina.
+Demais serradoras: OEE ~85% a 88%.
+Meta gerencial de OEE: 85% (premissa fictícia para a atividade).
+
+Todos os números de produção e operação são SIMULADOS para estudo acadêmico.
+A alteração afeta a base inteira: produção, paradas, programação e resumos.
+O OEE foi calculado pelos componentes disponibilidade x desempenho x qualidade,
+não por mera substituição do valor da coluna oee_pct.
